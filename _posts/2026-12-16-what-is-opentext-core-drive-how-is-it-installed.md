@@ -9,8 +9,6 @@ tags:
 last_modified_at: 2026-12-16T08:34:18-04:00
 ---
 
-## What is Opentext Core Drive?
-
 **Opentext Core Drive** is a desktop synchronization tool that allows users to synchronize 
 files and folders between OpenText Core Content Management and their computer. 
 In this way, you can work with synchronized files and folders directly from the desktop 
