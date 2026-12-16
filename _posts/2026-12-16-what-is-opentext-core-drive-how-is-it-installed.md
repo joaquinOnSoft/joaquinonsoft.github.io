@@ -61,7 +61,7 @@ selecting the **Enable Core Drive** checkbox, and saving the changes.
 
 To launch Opentext Core Drive you must browse to `<drive>\Program Files (x86)\OpenText Core Drive` and execute **CoreDrive.exe**.
 
-By default desktop sync is disable.
+By default desktop sync is disabled.
 
 ![Desktop sync disabled](/images/2026-12-16-what-is-opentext-core-drive-how-is-it-installed/core-drive-desktop-sync-disabled.png)
 
