@@ -95,7 +95,8 @@ analytics:
 author:
   name             : "Joaquín Garzón"
   avatar           : "/images/joaquin.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Yo... he visto cosas que vosotros no creeríais"
+  bio              : "I've seen things you people wouldn't believe. Direct deploys on production,no backups. I watched undocumented projects out of control.
+All those moments will..."
   location         : "Madrid"
   email            :
   links:
