@@ -85,10 +85,8 @@ social:
 
 # Analytics
 analytics:
-  provider               : google # false (default), "google", "google-universal", "google-gtag", "custom"
-  google:
-    tracking_id          : UA-111295132-1
-    anonymize_ip         : # true, false (default)
+  provider               : custom # false (default), "google", "google-universal", "google-gtag", "custom"
+  # "custom" loads _includes/analytics-providers/custom.html (GoatCounter, code: joaquinonsoft)
 
 
 # Site Author
