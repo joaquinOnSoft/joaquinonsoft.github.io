@@ -2,6 +2,7 @@
 title: "Crear un tipo de documento en función del mime-type en Nuxeo"
 header:
   image: /images/nuxeo-contract-custom-doc-type-570x255.png
+  teaser: /images/nuxeo-contract-custom-doc-type-570x255.png
   og_image: /images/nuxeo-contract-custom-doc-type-570x255.png
 tags:
   - Nuxeo

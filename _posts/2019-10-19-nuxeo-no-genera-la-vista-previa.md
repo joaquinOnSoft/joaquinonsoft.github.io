@@ -2,6 +2,7 @@
 title: "Nuxeo no genera la vista previa"
 header:
   image: /images/nuxeo-no-genera-la-vista-previa-570x255.png
+  teaser: /images/nuxeo-no-genera-la-vista-previa-570x255.png
   og_image: /images/nuxeo-no-genera-la-vista-previa-570x255.png
 tags:
   - Nuxeo

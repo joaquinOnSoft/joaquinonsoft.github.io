@@ -2,6 +2,7 @@
 title: "Extraer metadatos de imágenes en Nuxeo"
 header:
   image: /images/imagen-geolocalizada-por-coordenadas-gps-nuxeo-570x255.png
+  teaser: /images/imagen-geolocalizada-por-coordenadas-gps-nuxeo-570x255.png
   og_image: /images/imagen-geolocalizada-por-coordenadas-gps-nuxeo-570x255.png
 tags:
   - Nuxeo

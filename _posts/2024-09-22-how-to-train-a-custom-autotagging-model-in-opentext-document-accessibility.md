@@ -2,6 +2,7 @@
 title: "How to train a custom autotagging model in Opentext Document Accessibility"
 header:
   image: /images/2024-09-22-how-to-train-a-custom-autotagging-model-in-opentext-document-accessibility/181-auto-tag-with.png
+  teaser: /images/2024-09-22-how-to-train-a-custom-autotagging-model-in-opentext-document-accessibility/181-auto-tag-with.png
   og_image: /images/2024-09-22-how-to-train-a-custom-autotagging-model-in-opentext-document-accessibility/181-auto-tag-with.png
 tags:
   - OpenText

@@ -2,6 +2,7 @@
 title: "Pantalla en negro tras login con xRDP en SUSE"
 header:
   image: /images/2022-10-25-pantalla-en-negro-tras-login-con-xrdp-en-suse/pantalla-en-negro-tras-login-con-xrdp-en-suse.png
+  teaser: /images/2022-10-25-pantalla-en-negro-tras-login-con-xrdp-en-suse/pantalla-en-negro-tras-login-con-xrdp-en-suse.png
   og_image: /images/2022-10-25-pantalla-en-negro-tras-login-con-xrdp-en-suse/pantalla-en-negro-tras-login-con-xrdp-en-suse.png
 tags:
   - xRDP

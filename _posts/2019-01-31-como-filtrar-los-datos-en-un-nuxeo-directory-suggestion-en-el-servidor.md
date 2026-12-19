@@ -2,6 +2,7 @@
 title: "¿Como filtrar los datos en un nuxeo-directory-suggestion en el servidor?"
 header:
   image: /images/nuxeo-drectory-suggestion-filtered-570x255.png
+  teaser: /images/nuxeo-drectory-suggestion-filtered-570x255.png
   og_image: /images/nuxeo-drectory-suggestion-filtered-570x255.png
 tags:
   - Nuxeo
@@ -28,6 +29,7 @@ Por lo tanto para aplicar el filtro tan sólo debemos asignar el siguiente valor
 > {«filters» : «parent=europe»}
 
  
+{% raw %}
 ```xml
    <nuxeo-directory-suggestion role="widget" 
                                 value="{{document.properties.geo:country}}" 
@@ -37,6 +39,7 @@ Por lo tanto para aplicar el filtro tan sólo debemos asignar el siguiente valor
                                 min-chars="0">
     </nuxeo-directory-suggestion>
 ``` 
+{% endraw %}
 
 ![nuxeo-directory-suggestion params](/images/nuxeo-directory-suggestion-params.png "nuxeo-directory-suggestion params")
 

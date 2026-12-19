@@ -2,6 +2,7 @@
 title: "Como añadir un facet a un tipo de documento en Nuxeo"
 header:
   image: /images/add-facet-to-document-type-xml-extension-570x255.png
+  teaser: /images/add-facet-to-document-type-xml-extension-570x255.png
   og_image: /images/add-facet-to-document-type-xml-extension-570x255.png
 tags:
   - Nuxeo

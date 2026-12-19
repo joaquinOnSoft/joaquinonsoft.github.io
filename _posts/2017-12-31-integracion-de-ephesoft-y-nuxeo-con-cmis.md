@@ -2,6 +2,7 @@
 title: "Integración de Ephesoft y Nuxeo con CMIS"
 header:
   image: /images/ephesoft-admin-home-page-350x205.png
+  teaser: /images/ephesoft-admin-home-page-350x205.png
   og_image: /images/ephesoft-admin-home-page-350x205.png
 tags:
   - Nuxeo

@@ -2,6 +2,7 @@
 title: "El futuro del DAM II (continuación)"
 header:
   image: /images/dam-vendors-570x255.png
+  teaser: /images/dam-vendors-570x255.png
   og_image: /images/dam-vendors-570x255.png
 tags:
   - DAM

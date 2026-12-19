@@ -2,6 +2,7 @@
 title: "Crear un usuario desde línea de comandos en TeamSite"
 header:
   image: /images/2022-05-17-crear-un-usuario-desde-linea-de-comandos-en-teamsite/crear-un-usuario-desde-linea-de-comandos-en-teamsite.png
+  teaser: /images/2022-05-17-crear-un-usuario-desde-linea-de-comandos-en-teamsite/crear-un-usuario-desde-linea-de-comandos-en-teamsite.png
   og_image: /images/2022-05-17-crear-un-usuario-desde-linea-de-comandos-en-teamsite/crear-un-usuario-desde-linea-de-comandos-en-teamsite.png
 tags:
   - OpenText

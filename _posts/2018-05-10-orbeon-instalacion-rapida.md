@@ -2,6 +2,7 @@
 title: "Orbeon: Instalación rápida"
 header:
   image: /images/orbeon-form-builder-example-460x255.png
+  teaser: /images/orbeon-form-builder-example-460x255.png
   og_image: /images/orbeon-form-builder-example-460x255.png
 tags:
   - Orbeon

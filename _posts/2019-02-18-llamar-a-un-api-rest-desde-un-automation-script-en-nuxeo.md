@@ -2,6 +2,7 @@
 title: "Llamar a un API REST desde un automation script en Nuxeo"
 header:
   image: /images/nuxeo-api-first-468x255.png
+  teaser: /images/nuxeo-api-first-468x255.png
   og_image: /images/nuxeo-api-first-468x255.png
 tags:
   - Nuxeo
@@ -170,6 +171,7 @@ Cuando la operación se ejecute el navegador llamará al método **_onWeatherCha
 
 Este sería el código completo del nuevo web element:
 
+{% raw %}
 ```html
 <!--
 `nuxeo-geofile-create-layout`
@@ -236,6 +238,7 @@ Este sería el código completo del nuevo web element:
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 Una vez desplegados nuestros cambios el formulatio de creación de nuestro documento tendría este aspecto:
 

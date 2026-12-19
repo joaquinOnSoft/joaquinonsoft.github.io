@@ -2,6 +2,7 @@
 title: "Experience Customer Data Platform (CDP)"
 header:
   image: /images/2022-10-11-experience-customer-data-platform-cdp/experience-customer-data-platform-cdp.png
+  teaser: /images/2022-10-11-experience-customer-data-platform-cdp/experience-customer-data-platform-cdp.png
   og_image: /images/2022-10-11-experience-customer-data-platform-cdp/experience-customer-data-platform-cdp.png
 tags:
   - OpenText

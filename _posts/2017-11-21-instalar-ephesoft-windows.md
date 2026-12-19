@@ -2,6 +2,7 @@
 title: "Instalar Ephesoft en Windows"
 header:
   image: /images/instalar-ephesoft-en-windows.png
+  teaser: /images/instalar-ephesoft-en-windows.png
   og_image: /images/instalar-ephesoft-en-windows.png
 tags:
   - Nuxeo

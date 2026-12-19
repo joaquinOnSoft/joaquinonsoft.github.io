@@ -2,6 +2,7 @@
 title: "Metadato pregenerado por Nuxeo en la creación del documento"
 header:
   image: /images/metadato-pregenerado-nuxeo-570x255.png
+  teaser: /images/metadato-pregenerado-nuxeo-570x255.png
   og_image: /images/metadato-pregenerado-nuxeo-570x255.png
 tags:
   - Nuxeo
@@ -62,6 +63,7 @@ A continuación crearemos un Event Handler desde el menu Automation > Event Hand
 ## Vista de creación
 La vista de nuestro formulario de creación para el tipo de documento «Tender» tendrá este aspecto en View Designer:
 
+{% raw %}
 ```html
 <!--
 `nuxeo-tender-create-layout`
@@ -116,6 +118,7 @@ La vista de nuestro formulario de creación para el tipo de documento «Tender»
   </script>
 </dom-module>
 ```
+{% endraw %}
  
 
 ### Desplegando los cambios

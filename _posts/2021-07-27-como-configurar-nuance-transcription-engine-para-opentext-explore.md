@@ -2,6 +2,7 @@
 title: "Como configurar Nuance Transcription Engine (NTE) para OpenText Explore"
 header:
   image: /images/00-nuance-transcription-engine-nte.png
+  teaser: /images/00-nuance-transcription-engine-nte.png
   og_image: /images/00-nuance-transcription-engine-nte.png
 tags:
   - OpenText

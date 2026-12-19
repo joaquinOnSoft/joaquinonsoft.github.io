@@ -2,6 +2,7 @@
 title: "Como personalizar el layout de la página para un tipo de documento en Nuxeo"
 header:
   image: /images/Captura-de-pantalla-2019-03-21-a-las-22.08.03.png
+  teaser: /images/Captura-de-pantalla-2019-03-21-a-las-22.08.03.png
   og_image: /images/Captura-de-pantalla-2019-03-21-a-las-22.08.03.png
 tags:
   - Nuxeo
@@ -87,6 +88,7 @@ El nuevo layout se define en el web element
 
 En este ejemplo vamos a eliminar la sección de información, donde se muestra la información de Estado, Versión, Última modificación… El nuevo layout definido en el web element mydocpage-document-page.html tendrá un aspecto similar a este:
 
+{% raw %}
 ```html 
 <!--
 `mydocpage-document-page`
@@ -330,6 +332,7 @@ En este ejemplo vamos a eliminar la sección de información, donde se muestra l
 
 </dom-module>
 ```
+{% endraw %}
 
 Este web component esta basado en el componente [nuxeo-document-page](https://github.com/nuxeo/nuxeo-web-ui/blob/master/elements/document/nuxeo-document-page.js). En este ejemplo hemos partido de la vesión asociada con la versión LTS 2019 (10.10) de Nuxeo.
 

@@ -2,6 +2,7 @@
 title: "Retranscribir llamadas en OpenText Explore"
 header:
   image: /images/2023-02-17-retranscribir-llamadas-en-opentext-explore/explore_call_status.png
+  teaser: /images/2023-02-17-retranscribir-llamadas-en-opentext-explore/explore_call_status.png
   og_image: /images/2023-02-17-retranscribir-llamadas-en-opentext-explore/explore_call_status.png
 tags:
   - Qfiniti

@@ -2,6 +2,7 @@
 title: "Exportar e importar proyectos en TeamSite"
 header:
   image: /images/2022-08-01-exportar-e-importar-proyectos-en-teamsite/project-in-estudio-teamsite.png
+  teaser: /images/2022-08-01-exportar-e-importar-proyectos-en-teamsite/project-in-estudio-teamsite.png
   og_image: /images/2022-08-01-exportar-e-importar-proyectos-en-teamsite/project-in-estudio-teamsite.png
 tags:
   - OpenText

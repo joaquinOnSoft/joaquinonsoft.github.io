@@ -2,6 +2,7 @@
 title: "Validación personalizada de formularios en WebUI (Nuxeo)"
 header:
   image: /images/validacion-personalizada-de-formularios-en-WebUI-Nuxeo-570x255.png
+  teaser: /images/validacion-personalizada-de-formularios-en-WebUI-Nuxeo-570x255.png
   og_image: /images/validacion-personalizada-de-formularios-en-WebUI-Nuxeo-570x255.png
 tags:
   - Nuxeo
@@ -35,6 +36,7 @@ Veamos un ejemplo con un caso real. Supongamos que tenemos un tipo de documento 
 
 Esta sería la implementación de nuestro método validate, en el que se comprueba que sólo exista una respuesta valida  entre las añadidas como posibles respuestas:
 
+{% raw %}
 ```html 
 <!--
 `one-valid-answer-exercise-edit-layout`
@@ -121,6 +123,7 @@ Esta sería la implementación de nuestro método validate, en el que se comprue
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 Si intentamos crear un ejercicio con más de una respuesta correcta al pulsar sobre el botón CREAR el sistema mostrará un mensaje de error y no nos permitirá crear el ejercicio.
 

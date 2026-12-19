@@ -2,6 +2,7 @@
 title: "How to remediate floating position tables with OTS?"
 header:
   image: /images/2024-10-15-how-to-remediate-floating-position-tables-with-ots/01-floating-position-table.png
+  teaser: /images/2024-10-15-how-to-remediate-floating-position-tables-with-ots/01-floating-position-table.png
   og_image: /images/2024-10-15-how-to-remediate-floating-position-tables-with-ots/01-floating-position-table.png
 tags:
   - OpenText

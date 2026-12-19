@@ -2,6 +2,7 @@
 title: "OpenText Output Transformation Server: tips and tricks"
 header:
   image: /images/2024-09-23-output-transformation-server-tips-and-tricks/01-p-tag-used-in-header.png
+  teaser: /images/2024-09-23-output-transformation-server-tips-and-tricks/01-p-tag-used-in-header.png
   og_image: /images/2024-09-23-output-transformation-server-tips-and-tricks/01-p-tag-used-in-header.png
 tags:
   - OpenText

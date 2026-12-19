@@ -2,6 +2,7 @@
 title: "Como crear una rendition personalizada en Nuxeo"
 header:
   image: /images/nuxeo-custom-view-rendition-570x255.png
+  teaser: /images/nuxeo-custom-view-rendition-570x255.png
   og_image: /images/nuxeo-custom-view-rendition-570x255.png
 tags:
   - Nuxeo

@@ -2,6 +2,7 @@
 title: "Nuxeo: Soporte multiidioma en vocabularios"
 header:
   image: /images/vocabulario-multiidioma.jpeg
+  teaser: /images/vocabulario-multiidioma.jpeg
   og_image: /images/vocabulario-multiidioma.jpeg
 tags:
   - Nuxeo

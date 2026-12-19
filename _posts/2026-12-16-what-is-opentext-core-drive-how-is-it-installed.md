@@ -2,6 +2,7 @@
 title: "What is OpenText Core Drive? How is it installed?"
 header:
   image: /images/2026-12-16-what-is-opentext-core-drive-how-is-it-installed/core-drive-desktop-sync-disabled.png
+  teaser: /images/2026-12-16-what-is-opentext-core-drive-how-is-it-installed/core-drive-desktop-sync-disabled.png
   og_image: /images/2026-12-16-what-is-opentext-core-drive-how-is-it-installed/core-drive-desktop-sync-disabled.png
 tags:
   - OpenText

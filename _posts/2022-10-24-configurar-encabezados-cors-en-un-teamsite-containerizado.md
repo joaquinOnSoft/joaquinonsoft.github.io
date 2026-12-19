@@ -2,6 +2,7 @@
 title: "Configurar encabezados CORS en un TeamSite containerizado"
 header:
   image: /images/2022-10-24-configurar-encabezados-cors-en-un-teamsite-containerizado/no-access-control-allow-horigin-header-is-present.png
+  teaser: /images/2022-10-24-configurar-encabezados-cors-en-un-teamsite-containerizado/no-access-control-allow-horigin-header-is-present.png
   og_image: /images/2022-10-24-configurar-encabezados-cors-en-un-teamsite-containerizado/no-access-control-allow-horigin-header-is-present.png
 tags:
   - OpenText

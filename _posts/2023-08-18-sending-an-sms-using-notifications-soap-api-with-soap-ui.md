@@ -2,6 +2,7 @@
 title: "Sending an SMS using Notifications SOAP API with SOAP UI"
 header:
   image: /images/2023-08-18-sending-an-sms-using-notifications-soap-api-with-soap-ui/00-sms-in-mobile-phone.jpg
+  teaser: /images/2023-08-18-sending-an-sms-using-notifications-soap-api-with-soap-ui/00-sms-in-mobile-phone.jpg
   og_image: /images/2023-08-18-sending-an-sms-using-notifications-soap-api-with-soap-ui/00-sms-in-mobile-phone.jpg
 tags:
   - Notifications

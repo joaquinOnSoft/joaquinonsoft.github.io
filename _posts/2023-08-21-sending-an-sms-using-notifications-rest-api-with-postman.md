@@ -2,6 +2,7 @@
 title: "Sending an SMS using Notifications REST API with Postman"
 header:
   image: /images/2023-08-21-sending-an-sms-using-notifications-rest-api-with-postman/00-sending-an-sms-using-notifications-rest-api-with-postman.jpg
+  teaser: /images/2023-08-21-sending-an-sms-using-notifications-rest-api-with-postman/00-sending-an-sms-using-notifications-rest-api-with-postman.jpg
   og_image: /images/2023-08-21-sending-an-sms-using-notifications-rest-api-with-postman/00-sending-an-sms-using-notifications-rest-api-with-postman.jpg
 tags:
   - Notifications

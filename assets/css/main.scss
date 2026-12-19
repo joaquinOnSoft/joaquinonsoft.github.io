@@ -1,0 +1,42 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* ==========================================================================
+   Personalización: rejilla de posts en la home (entries_layout: grid)
+   El tema usa 4 columnas con floats; aquí se sustituye por CSS Grid
+   con una sola columna en cualquier ancho de pantalla.
+   ========================================================================== */
+
+.entries-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2em;
+
+  /* el clearfix del tema genera un ::after que ocuparía una celda */
+  &::after {
+    display: none;
+  }
+
+  .grid__item {
+    float: none;
+    width: auto;
+    margin: 0 !important;
+    clear: none !important;
+
+    .archive__item-teaser {
+      max-height: 320px;
+    }
+
+    .archive__item-excerpt {
+      display: block;
+      font-size: $type-size-6;
+    }
+  }
+}

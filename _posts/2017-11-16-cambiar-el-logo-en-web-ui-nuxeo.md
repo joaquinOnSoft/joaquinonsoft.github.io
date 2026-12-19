@@ -2,6 +2,7 @@
 title: "Como cambiar el logo en Web UI (Nuxeo)"
 header:
   image: /images/web-ui-custom-logo-1200x886.png
+  teaser: /images/web-ui-custom-logo-1200x886.png
   og_image: /images/web-ui-custom-logo-1200x886.png
 tags:
   - Nuxeo

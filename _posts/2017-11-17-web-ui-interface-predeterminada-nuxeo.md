@@ -2,6 +2,7 @@
 title: "Usar Web UI como la interface predeterminada en Nuxeo"
 header:
   image: /images/web-ui-nuxeo-570x255.png
+  teaser: /images/web-ui-nuxeo-570x255.png
   og_image: /images/web-ui-nuxeo-570x255.png
 tags:
   - Nuxeo

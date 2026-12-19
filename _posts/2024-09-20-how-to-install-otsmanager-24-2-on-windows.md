@@ -2,6 +2,7 @@
 title: "How to install OTSManager 24.2 on Windows"
 header:
   image: /images/2020-04-20-error-en-la-publicacion-de-teamsite-error-while-executing-task-production-deployment/71-ots-manager-resources.png
+  teaser: /images/2020-04-20-error-en-la-publicacion-de-teamsite-error-while-executing-task-production-deployment/71-ots-manager-resources.png
   og_image: /images/2020-04-20-error-en-la-publicacion-de-teamsite-error-while-executing-task-production-deployment/71-ots-manager-resources.png
 tags:
   - OpenText

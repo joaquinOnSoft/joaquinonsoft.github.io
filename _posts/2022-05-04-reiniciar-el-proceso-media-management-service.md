@@ -2,6 +2,7 @@
 title: "Reiniciar el proceso Media Management service"
 header:
   image: /images/2022-05-04-reiniciar-el-proceso-media-management-service/reiniciar-opentext-media-management-desde-la-app-services.png
+  teaser: /images/2022-05-04-reiniciar-el-proceso-media-management-service/reiniciar-opentext-media-management-desde-la-app-services.png
   og_image: /images/2022-05-04-reiniciar-el-proceso-media-management-service/reiniciar-opentext-media-management-desde-la-app-services.png
 tags:
   - OpenText

@@ -2,6 +2,7 @@
 title: "Como evitar la excepción OperationException: No type adapter found for input: X and output Y"
 header:
   image: /images/operationexception-no-type-adapter-found-for-input-X-and-output-Y-570x255.png
+  teaser: /images/operationexception-no-type-adapter-found-for-input-X-and-output-Y-570x255.png
   og_image: /images/operationexception-no-type-adapter-found-for-input-X-and-output-Y-570x255.png
 tags:
   - Nuxeo

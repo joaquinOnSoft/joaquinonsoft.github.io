@@ -2,6 +2,7 @@
 title: "Primeros pasos con una máquina virtual con Nuxeo"
 header:
   image: /images/nuxeo-virtual-machine-virtualbox-570x255.png
+  teaser: /images/nuxeo-virtual-machine-virtualbox-570x255.png
   og_image: /images/nuxeo-virtual-machine-virtualbox-570x255.png
 tags:
   - Nuxeo

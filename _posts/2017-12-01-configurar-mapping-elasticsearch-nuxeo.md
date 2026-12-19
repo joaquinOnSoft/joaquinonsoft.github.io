@@ -2,6 +2,7 @@
 title: "Configurar mapping elasticsearch en Nuxeo"
 header:
   image: /images/mapping-elasticsearch-nuxeo-350x205.jpg
+  teaser: /images/mapping-elasticsearch-nuxeo-350x205.jpg
   og_image: /images/mapping-elasticsearch-nuxeo-350x205.jpg
 tags:
   - Nuxeo

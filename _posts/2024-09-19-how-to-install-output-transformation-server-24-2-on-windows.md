@@ -2,6 +2,7 @@
 title: "How to install Output Transformation Server 24.2 on Windows"
 header:
   image: /images/2024-09-19-how-to-install-output-transformation-server-24-2-on-windows/08-Output-Transformation-Designer.png
+  teaser: /images/2024-09-19-how-to-install-output-transformation-server-24-2-on-windows/08-Output-Transformation-Designer.png
   og_image: /images/2024-09-19-how-to-install-output-transformation-server-24-2-on-windows/08-Output-Transformation-Designer.png
 tags:
   - OpenText

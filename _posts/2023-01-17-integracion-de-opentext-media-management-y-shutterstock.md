@@ -2,6 +2,7 @@
 title: "Integración de OpenText Media Management y ShutterStock"
 header:
   image: /images/2023-01-17-integracion-de-opentext-media-management-y-shutterstock/opentext-media-management-stock-libraries-shutterstock.png
+  teaser: /images/2023-01-17-integracion-de-opentext-media-management-y-shutterstock/opentext-media-management-stock-libraries-shutterstock.png
   og_image: /images/2023-01-17-integracion-de-opentext-media-management-y-shutterstock/opentext-media-management-stock-libraries-shutterstock.png
 tags:
   - Shutterstock

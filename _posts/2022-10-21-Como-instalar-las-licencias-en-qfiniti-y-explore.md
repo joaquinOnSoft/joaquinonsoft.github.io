@@ -2,6 +2,7 @@
 title: "Como instalar las licencias en Qfiniti y Explore"
 header:
   image: /images/2022-10-21-Como-instalar-las-licencias-en-qfiniti-y-explore/05-qfiniti-licenses-installed.png
+  teaser: /images/2022-10-21-Como-instalar-las-licencias-en-qfiniti-y-explore/05-qfiniti-licenses-installed.png
   og_image: /images/2022-10-21-Como-instalar-las-licencias-en-qfiniti-y-explore/05-qfiniti-licenses-installed.png
 tags:
   - OpenText

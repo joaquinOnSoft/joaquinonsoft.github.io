@@ -2,6 +2,7 @@
 title: "Traducción de la interface de usuario de Nuxeo"
 header:
   image: /images/atlas-continent-country-570x255.jpg
+  teaser: /images/atlas-continent-country-570x255.jpg
   og_image: /images/atlas-continent-country-570x255.jpg
 tags:
   - Nuxeo
@@ -25,6 +26,7 @@ Cuando generamos el layout para las vistas de un tipo de documento **se utilizan
 
 Para traducir la interface a otro idioma debemos sustituir los literales por una llamada al **método i18n()** del *behavior* **Nuxeo.LayoutBehavior**.
 
+{% raw %}
 ```xml
 <nuxeo-directory-suggestion role="widget" 
       value="{{document.properties.client:gender}}" 
@@ -32,9 +34,11 @@ Para traducir la interface a otro idioma debemos sustituir los literales por una
       directory-name="genders">
 </nuxeo-directory-suggestion>
 ```
+{% endraw %}
 
 **i18n()** recibe una etiqueta como entrada. Esta etiqueta debe estar definida en el fichero **messages.json** correspondiente a cada idioma.
 
+{% raw %}
 ```xml
 <nuxeo-directory-suggestion role="widget" 
       value="{{document.properties.client:gender}}" 
@@ -42,6 +46,7 @@ Para traducir la interface a otro idioma debemos sustituir los literales por una
       directory-name="genders">
 </nuxeo-directory-suggestion>
 ```
+{% endraw %}
 
 ## Ficheros de traducciones
 La **opción UI > Translations** de View Designer permite crear ficheros de traducciones para los diferentes idiomas que queramos traducir. El fichero de traducciones del idioma predeterminado se denomina **messages.json**. Es un fichero JSON en el que las **claves** son las etiquetas definidas para cada literal utilizado en la interface y el **valor** la traducción al idioma correspondiente.
@@ -84,6 +89,7 @@ En nuestro ejemplo el layout de creación del tipo de documento cliente tendría
 
 ![Nuxeo View Designer create layout source code](/images/nuxeo-view-designer-create-layout-source-code-744x567.png "Nuxeo View Designer create layout source code")
 
+{% raw %}
 ```html
 <!--
 `nuxeo-client-create-layout`
@@ -130,6 +136,7 @@ En nuestro ejemplo el layout de creación del tipo de documento cliente tendría
   </script>
 </dom-module>
 ```
+{% endraw %}
  
 
 ## Traducciones en github

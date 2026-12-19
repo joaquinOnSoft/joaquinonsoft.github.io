@@ -2,6 +2,7 @@
 title: "Ficheros CR2 en Creative Review de OTMM"
 header:
   image: /images/creative-review-otmm-with-cr2-file-570x255.jpg
+  teaser: /images/creative-review-otmm-with-cr2-file-570x255.jpg
   og_image: /images/creative-review-otmm-with-cr2-file-570x255.jpg
 tags:
   - OpenText

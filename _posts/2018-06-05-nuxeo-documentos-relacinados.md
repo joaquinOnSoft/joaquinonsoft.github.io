@@ -2,6 +2,7 @@
 title: "Nuxeo: Documentos relacionados"
 header:
   image: /images/nuxeo-related-documents-list-570x255.png
+  teaser: /images/nuxeo-related-documents-list-570x255.png
   og_image: /images/nuxeo-related-documents-list-570x255.png
 tags:
   - Nuxeo
@@ -419,6 +420,7 @@ El web element **nuxeo-se-add-relation-dialog** muestra un pop-up para añadir u
 
 Este es el código fuente del web element **nuxeo-se-add-relation-dialog**:
 
+{% raw %}
 ```html
 <!--
 @license
@@ -555,6 +557,7 @@ limitations under the License.
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 ## Borrar relación
 Por último necesitamos crear un web element encargado de borrar relaciones, **nuxeo-se-remove-relation-button**. Para el borrado utlizaremos la operación Relations.DeleteRelation. Al finalizar el borrado de la relación lanzaremos un **evento personalizado** llamado **relation-removed** para notificar que la relación ha sido eliminada.

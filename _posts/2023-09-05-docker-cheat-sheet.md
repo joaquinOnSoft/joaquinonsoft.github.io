@@ -2,6 +2,7 @@
 title: "Docker Cheat Sheet"
 header:
   image: /images/2023-09-05-docker-cheat-sheet/docker.png
+  teaser: /images/2023-09-05-docker-cheat-sheet/docker.png
   og_image: /images/2023-09-05-docker-cheat-sheet/docker.png
 tags:
   - Docker

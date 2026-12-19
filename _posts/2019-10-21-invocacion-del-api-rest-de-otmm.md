@@ -2,6 +2,7 @@
 title: "Invocación del API REST de OTMM"
 header:
   image: /images/OTMM-REST_API-create-session-documentation-570x255.png
+  teaser: /images/OTMM-REST_API-create-session-documentation-570x255.png
   og_image: /images/OTMM-REST_API-create-session-documentation-570x255.png
 tags:
   - OpenText

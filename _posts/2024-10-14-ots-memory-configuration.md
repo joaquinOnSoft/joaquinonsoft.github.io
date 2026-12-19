@@ -2,6 +2,7 @@
 title: "OpenText Output Transformation Server (OTS): memory configuration"
 header:
   image: /images/2024-10-14-ots-memory-configuration/01-Output-Transformation-Designer.png
+  teaser: /images/2024-10-14-ots-memory-configuration/01-Output-Transformation-Designer.png
   og_image: /images/2024-10-14-ots-memory-configuration/01-Output-Transformation-Designer.png
 tags:
   - OpenText

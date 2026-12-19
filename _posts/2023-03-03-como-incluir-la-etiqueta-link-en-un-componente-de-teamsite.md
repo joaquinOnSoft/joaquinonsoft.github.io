@@ -2,6 +2,7 @@
 title: "Como incluir la etiqueta link en un componente de teamsite"
 header:
   image: /images/2023-03-03-como-incluir-la-etiqueta-link-en-un-componente-de-teamsite/como-incluir-la-etiqueta-link-en-un-componente-de-teamsite.png
+  teaser: /images/2023-03-03-como-incluir-la-etiqueta-link-en-un-componente-de-teamsite/como-incluir-la-etiqueta-link-en-un-componente-de-teamsite.png
   og_image: /images/2023-03-03-como-incluir-la-etiqueta-link-en-un-componente-de-teamsite/como-incluir-la-etiqueta-link-en-un-componente-de-teamsite.png
 tags:
   - TeamSite

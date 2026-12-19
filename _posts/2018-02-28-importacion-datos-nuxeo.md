@@ -2,6 +2,7 @@
 title: "Importación de datos con Nuxeo"
 header:
   image: /images/nuxeo-data-import-570x255.png
+  teaser: /images/nuxeo-data-import-570x255.png
   og_image: /images/nuxeo-data-import-570x255.png
 tags:
   - Nuxeo

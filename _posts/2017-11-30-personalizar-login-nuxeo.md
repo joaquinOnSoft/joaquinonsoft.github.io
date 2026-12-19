@@ -2,6 +2,7 @@
 title: "Personalizar la pantalla de login en Nuxeo"
 header:
   image: /images/nuxeo-custom-login-page-570x255.png
+  teaser: /images/nuxeo-custom-login-page-570x255.png
   og_image: /images/nuxeo-custom-login-page-570x255.png
 tags:
   - Nuxeo

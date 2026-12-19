@@ -2,6 +2,7 @@
 title: "Ejecutar operaciones con permisos restringidos en Automation Script"
 header:
   image: /images/ejecutar-operaciones-con-permisos-restringidos-en-automation-script.png
+  teaser: /images/ejecutar-operaciones-con-permisos-restringidos-en-automation-script.png
   og_image: /images/ejecutar-operaciones-con-permisos-restringidos-en-automation-script.png
 tags:
   - Nuxeo

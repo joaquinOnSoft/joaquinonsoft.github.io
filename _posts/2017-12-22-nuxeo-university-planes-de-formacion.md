@@ -2,6 +2,7 @@
 title: "Nuxeo University: Planes de formación"
 header:
   image: /images/nuxeo-university-570x255.png
+  teaser: /images/nuxeo-university-570x255.png
   og_image: /images/nuxeo-university-570x255.png
 tags:
   - Nuxeo

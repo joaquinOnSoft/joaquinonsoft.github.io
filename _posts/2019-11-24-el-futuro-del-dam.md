@@ -2,6 +2,7 @@
 title: "El fututo del DAM"
 header:
   image: /images/el-futuro-del-dam-570x255.jpg
+  teaser: /images/el-futuro-del-dam-570x255.jpg
   og_image: /images/el-futuro-del-dam-570x255.jpg
 tags:
   - DAM

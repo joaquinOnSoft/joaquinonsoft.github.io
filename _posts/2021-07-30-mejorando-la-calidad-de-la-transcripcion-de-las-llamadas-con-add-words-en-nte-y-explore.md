@@ -2,6 +2,7 @@
 title: "Mejorando la calidad de la transcripción de las llamadas con Add Words en NTE y Explore"
 header:
   image: /images/24-nte-transcribe-2nd-time.png
+  teaser: /images/24-nte-transcribe-2nd-time.png
   og_image: /images/24-nte-transcribe-2nd-time.png
 tags:
   - OpenText

@@ -2,6 +2,7 @@
 title: "¿Como filtrar los datos en un nuxeo-directory-suggestion?"
 header:
   image: /images/como-filtrar-los-datos-en-un-nuxeo-directory-suggestion-570x255.png
+  teaser: /images/como-filtrar-los-datos-en-un-nuxeo-directory-suggestion-570x255.png
   og_image: /images/como-filtrar-los-datos-en-un-nuxeo-directory-suggestion-570x255.png
 tags:
   - Nuxeo
@@ -19,6 +20,7 @@ Vamos a crear un pequeño web element que permita filtrar los paises a mostrar e
 
 En primer lugar vamos a almacenar el valor del continente seleccionado en una variable. Para ello debemos definir una función que se llamará cuando se produzca evento **value-changed** del nuxeo-directory-suggestion que muestra el continente:
 
+{% raw %}
 ```html 
 <dom-module id="nuxeo-se-geo-schema-edit-layout">
   <template>
@@ -51,6 +53,7 @@ En primer lugar vamos a almacenar el valor del continente seleccionado en una va
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 A continuación vamos a escribir la función que se encargará de filtrar los paises en función del pais. Podemos darle a la función el nombre que queramos, pero debe recibir tres parametros:
 
@@ -72,6 +75,7 @@ A continuación vamos a escribir la función que se encargará de filtrar los pa
 	  
 Ahora sólo tenemos que hacer que asignar la nueva función a la propiedad queryResultsFilter del web element:
 
+{% raw %}
 ```xml
     <nuxeo-directory-suggestion value="{{document.properties.geo:country}}" 
                                 label="[[i18n('label.schema.geo.country')]]" 
@@ -81,9 +85,11 @@ Ahora sólo tenemos que hacer que asignar la nueva función a la propiedad query
                                 query-results-filter="[[_filterCountries]]">
     </nuxeo-directory-suggestion>
 ```
+{% endraw %}
 
 Este sería el código completo del web element:
 
+{% raw %}
 ```html
 <!--
 `nuxeo-se-geo-schema-edit-layout`
@@ -150,6 +156,7 @@ Este sería el código completo del web element:
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 Eh Voilà! nuestro nuxeo-directory-suggestion esta filtrando la lista de entradas del vocabulario.
 

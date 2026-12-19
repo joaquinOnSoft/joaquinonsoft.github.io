@@ -2,6 +2,7 @@
 title: "Integración de TeamSite y Core Experience Insights"
 header:
   image: /images/2022-10-07-integracion-de-teamsite-y-core-experience-insights/core-experience-insights-dashboard-drill-down.png
+  teaser: /images/2022-10-07-integracion-de-teamsite-y-core-experience-insights/core-experience-insights-dashboard-drill-down.png
   og_image: /images/2022-10-07-integracion-de-teamsite-y-core-experience-insights/core-experience-insights-dashboard-drill-down.png
 tags:
   - OpenText

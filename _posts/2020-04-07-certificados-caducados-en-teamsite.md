@@ -2,6 +2,7 @@
 title: "Certificados caducados en TeamSite"
 header:
   image: /images/The-Interwoven-Web-Daemon-was-unable-to-contact-the-Interwoven-Servlet-Engine-570x98.png
+  teaser: /images/The-Interwoven-Web-Daemon-was-unable-to-contact-the-Interwoven-Servlet-Engine-570x98.png
   og_image: /images/The-Interwoven-Web-Daemon-was-unable-to-contact-the-Interwoven-Servlet-Engine-570x98.png
 tags:
   - OpenText

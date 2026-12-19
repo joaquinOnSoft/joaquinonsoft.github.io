@@ -2,6 +2,7 @@
 title: "Mostrar la información del usuario en Web UI"
 header:
   image: /images/nuxeo-user-info-570x255.png
+  teaser: /images/nuxeo-user-info-570x255.png
   og_image: /images/nuxeo-user-info-570x255.png
 tags:
   - Nuxeo
@@ -25,6 +26,7 @@ Debemos repetir la operación para crear el nuevo web  element bajo la carpeta e
 
 View Designer generará la estructura por defecto para nuestro web element. Hay parte del código que podemos eliminar ya que no lo vamos a necesitar. A continuación aparece comentado el código a borrar:
 
+{% raw %}
 ```html
 <!--
 `nuxeo-user-info`
@@ -76,12 +78,15 @@ View Designer generará la estructura por defecto para nuestro web element. Hay 
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 Debemos recuperar la información del usuario, para ello vamos a utiliza el web element nuxeo-connection:
 
+{% raw %}
 ```xml
 <nuxeo-connection role="widget" user="{{user}}"></nuxeo-connection>
 ```
+{% endraw %}
 
 El objeto User que recupera nuxeo-connection tiene las siguientes propiedades:
 
@@ -110,6 +115,7 @@ Vamos a acceder a las diferentes propiedades y las mostraremos en pantalla, por 
 
 El código completo de nuestro nuevo web element trendrá este aspecto
 
+{% raw %}
 ```html 
 <!--
 `nuxeo-user-info`
@@ -189,6 +195,7 @@ El código completo de nuestro nuevo web element trendrá este aspecto
   </script>
 </dom-module>
 ```
+{% endraw %}
 
 Ahora que ya tenemos nuestro web element sólo tenemos que utilizarlos en las vista de nuestra elección. En este ejemplo lo vamos a añadir en la vista view de los documentos de tipo File:
 

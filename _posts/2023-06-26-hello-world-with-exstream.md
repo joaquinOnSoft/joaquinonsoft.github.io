@@ -2,6 +2,7 @@
 title: "Hello World with Exstream (1st Part)"
 header:
   image: /images/2023-06-26-hello-world-with-exstream/01-exstream-design.png
+  teaser: /images/2023-06-26-hello-world-with-exstream/01-exstream-design.png
   og_image: /images/2023-06-26-hello-world-with-exstream/01-exstream-design.png
 tags:
   - Exstream

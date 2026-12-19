@@ -2,6 +2,7 @@
 title: "Error en la publicación de Teamsite: 'Error while executing task: Production Deployment'"
 header:
   image: /images/teamsite-deploy-error-570x255.jpg
+  teaser: /images/teamsite-deploy-error-570x255.jpg
   og_image: /images/teamsite-deploy-error-570x255.jpg
 tags:
   - OpenText
